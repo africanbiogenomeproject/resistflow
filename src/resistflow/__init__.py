@@ -21,7 +21,7 @@ plot_trajectories, plot_scenario_comparison
     Plot simulation output.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 from resistflow.simulation.wright_fisher import simulate
 from resistflow.scenarios.presets import get_scenario, SCENARIOS

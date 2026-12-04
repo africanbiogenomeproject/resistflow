@@ -29,6 +29,7 @@ poetry install
 
 That's all you need for simulation, scenario comparison, parameter estimation, and local data. MalariaGEN API access is optional and covered in [section 3](#3-use-malariagen-data) below.
 
+`poetry install` also installs `openpyxl`, which is needed to read `.xlsx` files. Supported local file types are `.csv`, `.tsv` and `.xlsx`.
 ---
 
 ## Run the example and the tests
