@@ -87,7 +87,7 @@ def load_local_data(path):
         df = pd.read_csv(path)
     elif suffix == ".tsv":
         df = pd.read_csv(path, sep="\t")
-    elif suffix in (".xlsx", ".xls"):
+    elif suffix == ".xlsx":
         df = pd.read_excel(path)
     else:
         raise ValueError(
